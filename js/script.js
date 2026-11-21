@@ -87,7 +87,7 @@ revealEls.forEach(el => observer.observe(el));
 
   window.chatwootSettings = {"position":"right","type":"expanded_bubble","launcherTitle":"Saiba Mais"};
   (function(d,t) {
-    var BASE_URL="https://chat.toolster.com.br";
+    var BASE_URL="https://chat.rafaeldev.com";
     var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
     g.src=BASE_URL+"/packs/js/sdk.js";
     g.async = true;
