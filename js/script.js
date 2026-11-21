@@ -85,17 +85,22 @@ const revealEls = document.querySelectorAll(
 revealEls.forEach(el => observer.observe(el));
 
 
-  window.chatwootSettings = {"position":"right","type":"expanded_bubble","launcherTitle":"Saiba Mais"};
-  (function(d,t) {
-    var BASE_URL="https://chat.rafaeldev.com";
-    var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
-    g.src=BASE_URL+"/packs/js/sdk.js";
+// ===== CHATWOOT INTEGRATION =====
+
+window.chatwootSettings = { "position": "right", "type": "expanded_bubble", "launcherTitle": "Saiba Mais" };
+(function (d, t) {
+    var BASE_URL = "https://chat.rafaeldev.com";
+    var g = d.createElement(t), s = d.getElementsByTagName(t)[0];
+    g.src = BASE_URL + "/packs/js/sdk.js";
     g.async = true;
-    s.parentNode.insertBefore(g,s);
-    g.onload=function(){
-      window.chatwootSDK.run({
-        websiteToken: 'x7cVVLXy6c84iMbwoG9KHaVN',
-        baseUrl: BASE_URL
-      })
+    s.parentNode.insertBefore(g, s);
+    g.onload = function () {
+        window.chatwootSDK.run({
+            websiteToken: 'eUJ5N8r6ofHSCwyTWGuiUSUN',
+            baseUrl: BASE_URL
+        })
     }
-  })(document,"script");
+})(document, "script");
+
+
+
