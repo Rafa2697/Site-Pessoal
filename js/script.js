@@ -90,7 +90,7 @@ revealEls.forEach(el => observer.observe(el));
 
   window.chatwootSettings = {"position": "right", "type": "expanded_bubble", "launcherTitle":"Fale conosco 🤖"};
   (function(d,t) {
-    var BASE_URL="chatwoot.rafaeldev.com";
+    var BASE_URL="https://chatwoot.rafaeldev.com";
     var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
     g.src=BASE_URL+"/packs/js/sdk.js";
     g.async = true;
