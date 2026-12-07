@@ -87,20 +87,23 @@ revealEls.forEach(el => observer.observe(el));
 
 // ===== CHATWOOT INTEGRATION =====
 
-window.chatwootSettings = { "position": "right", "type": "expanded_bubble", "launcherTitle": "Saiba Mais" };
-(function (d, t) {
-    var BASE_URL = "https://chat.rafaeldev.com";
-    var g = d.createElement(t), s = d.getElementsByTagName(t)[0];
-    g.src = BASE_URL + "/packs/js/sdk.js";
+
+  window.chatwootSettings = {"position": "right", "type": "expanded_bubble", "launcherTitle":"Fale conosco 🤖"};
+  (function(d,t) {
+    var BASE_URL="http://chatwoot-dhtmudco2xd274w8oohu3pdn.72.61.44.40.sslip.io";
+    var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+    g.src=BASE_URL+"/packs/js/sdk.js";
     g.async = true;
-    s.parentNode.insertBefore(g, s);
-    g.onload = function () {
-        window.chatwootSDK.run({
-            websiteToken: 'eUJ5N8r6ofHSCwyTWGuiUSUN',
-            baseUrl: BASE_URL
-        })
+    s.parentNode.insertBefore(g,s);
+    g.onload=function(){
+      window.chatwootSDK.run({
+        websiteToken: 'ULy9AZinjJBmUBAx9G8Ep4px',
+        baseUrl: BASE_URL
+      })
     }
-})(document, "script");
+  })(document,"script");
+
+
 
 
 
