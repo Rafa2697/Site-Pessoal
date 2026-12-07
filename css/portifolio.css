@@ -506,6 +506,8 @@ body::before {
 .bg-1001cell   { background-image: url('../imagens/1001cell.png'); }
 .bg-gabriel    { background-image: url('../imagens/sitegabriel.png'); }
 .bg-precobom   { background-image: url('../imagens/loprecobom.png'); }
+.bg-portalguarau { background-image: url('../imagens/portalguarau.png'); }
+.bg-salvador { background-image: url('../imagens/institutosalvador.png'); }
 
 /* Empty state */
 .empty-state {
